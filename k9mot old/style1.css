@@ -1,0 +1,75 @@
+/* Base style sheet for web sites.	
+*/
+
+	body, p, blockquote, center, td, th, ul, ol, div, span, layer { font-family:arial,helvetica,sans-serif; font-size:14px; }
+
+	H5 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555; font-weight:bold; font-size:14px; }
+	H5 a { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#03f; font-weight:bold; font-size:14px; }
+		h5 a:link, h5 a:visited { color:#999; color:#03f; }
+		h5 a:active, h5 a:hover { color:#f60; }
+	H4 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555; font-weight:bold; font-size:16px; }
+	H4 a { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#03f; font-weight:bold; font-size:16px; }
+		h4 a:link, h4 a:visited { color:#999; color:#03f; }
+		h4 a:active, h4 a:hover { color:#f60; }
+	H3 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555; font-weight:bold; font-size:18px; }
+	H3 a { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#03f; font-weight:bold; font-size:18px; }
+		h3 a:link, h3 a:visited { color:#999; color:#03f; }
+		h3 a:active, h3 a:hover { color:#f60; }
+	H2 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555; font-weight:bold; font-size:20px; }
+	H2 a { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#03f; font-weight:bold; font-size:20px; }
+		h2 a:link, h2 a:visited { color:#999; color:#03f; }
+		h2 a:active, h2 a:hover { color:#f60; }
+	H1 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555; font-weight:bold; font-size:22px; }
+	H1 a { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#03f; font-weight:bold; font-size:22px; }
+		h1 a:link, h1 a:visited { color:#999; color:#03f; }
+		h1 a:active, h1 a:hover { color:#f60; }
+
+	A { font-family:arial,helvetica,sans-serif }
+	A:visited { color:#999; color:#03f; }
+	A:hover, A:active { color:#f60; }
+
+	.search { font-family:arial; font-size:11px; }
+
+	.footer { font-family:arial,helvetica,sans-serif; font-size:10px; }
+	.footer a:link, .footer a:visited { color:#999; color:#03f; }
+	.footer a:hover, .footer a:active { color:#f60; }
+
+	.globalnav { font-family:arial,helvetica,sans-serif; font-size:13px; }
+	.globalnav a:link, .globalnav a:visited { color:#999; color:#03f; }
+	.globalnav a:active, .globalnav a:hover  { color:#f60; }
+
+	.banner1 { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#ffffff; font-size:18px; }
+	.banner2 { font-family:verdana,arial,helvetica,sans-serif; color:#ffffff; font-weight:bold; font-size:12px; }
+
+	.topnav { font-family:arial,helvetica,sans-serif;  color:#ffffff; background:#000000; font-size:14px; }
+	.topnav a:link, .topnav a:visited { color:#ffffff; text-decoration:none; }
+	.topnav a:active, .topnav a:hover  { color:#fc0; }
+
+	.navsubbanner { font-family:arial,helvetica,sans-serif; color:#000000; background:#D3D3D3; font-size:14px; }
+	.navsubbanner a:link, .navsubbanner a:visited { color:#000000; text-decoration: none; }
+	.navsubbanner a:active, .navsubbanner a:hover { color:#0000A0; }
+
+	.leftheader { font-family:"Trebuchet MS",arial,helvetica,sans-serif; color:#555555; font-weight:bold; font-size:16px; }
+	.leftheader a:link, .leftheader a:visited { color:#999; color:#03f; }
+	.leftheader a:active, .leftheader a:hover { color:#f60; }
+
+	.leftnav  { font-family:Arial, Helvetica, sans-serif; font-size:11px; }
+	.leftnav a:link, .leftnav a:visited { color:#999; color:#03f; }
+	.leftnav a:active, .leftnav a:hover { color:#f60; }
+
+	.motoblue { background:#3FF; }
+	.stb, .smallthematicbreak { margin-top: 14px; }
+	.mtb, .mediumthematicbreak  { margin-top:18px; }
+	.indent { margin:14pt 0;}
+
+	#bevel1	{ background:#666; }
+	#bevel2	{ background:#000; }
+	#bevel3	{ background:#ccc; }
+	#bevel4	{ background:#003399; }
+
+	.smalltxt { font-family:arial,helvetica,sans-serif; font-size:10px; }
+	.smalltxt a:link, .smalltxt a:visited { color:#999; color:#03f; }
+	.smalltxt a:hover, .smalltxt a:active { color:#f60; }
+
+	ul { margin-left: 20px;list-style-image: url('file:///C:/Documents%20and%20Settings/brandon/Local%20Settings/Temporary%20Internet%20Files/standards/images/orangebullet.gif') }
+	td h2 { margin-bottom: .75em; }
